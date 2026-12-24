@@ -1,1 +1,1 @@
-We now resolving the merge conflict
+We now resolving the merge conflictFirst commit
