@@ -1,2 +1,2 @@
 Welcome to Git Collaboration
-This change is made by user 2
+This change is resolved by combining User 1 and User 2 changes
